@@ -26,12 +26,12 @@ public class Player {
     private Double red_cards;
     private Double expected_goals;
     private Double expected_assists;
-    private Double team_name;
+    private String team_name;
 
     public Player() {
     }
 
-    public Player(String name, String nation, String position, Integer age, Integer matches_played, Integer starts, Double minutes_played, Double goals, Double assists, Double penalties_scored, Double yellow_cards, Double red_cards, Double expected_goals, Double expected_assists, Double team_name) {
+    public Player(String name, String nation, String position, Integer age, Integer matches_played, Integer starts, Double minutes_played, Double goals, Double assists, Double penalties_scored, Double yellow_cards, Double red_cards, Double expected_goals, Double expected_assists, String team_name) {
         this.name = name;
         this.nation = nation;
         this.position = position;
@@ -165,11 +165,11 @@ public class Player {
         this.expected_assists = expected_assists;
     }
 
-    public Double getTeam_name() {
+    public String getTeam_name() {
         return team_name;
     }
 
-    public void setTeam_name(Double team_name) {
+    public void setTeam_name(String team_name) {
         this.team_name = team_name;
     }
 }
