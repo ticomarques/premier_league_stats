@@ -1,4 +1,4 @@
-package com.premier.premier_zone.player.Model;
+package com.premier.premier_zone.player.model;
 
 
 import jakarta.persistence.Column;
