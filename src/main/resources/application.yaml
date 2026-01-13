@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: premierzone
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/prem_stats
+    username: postgres
+    password: ${DATASOURCE_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    properties:
+        format_sql: true
