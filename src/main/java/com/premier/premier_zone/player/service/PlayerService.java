@@ -29,7 +29,7 @@ public class PlayerService {
                 .collect(Collectors.toList());
     }
 
-    public List<Player> getplayerByName(String playerName) {
+    public List<Player> getPlayerByName(String playerName) {
         return playerRepository.findAll().stream()
                 .filter(player -> player.getName().toLowerCase().contains(playerName.toLowerCase()))
                 .collect(Collectors.toList());
@@ -37,13 +37,13 @@ public class PlayerService {
 
     public List<Player> getPlayersByPosition(String position) {
         return playerRepository.findAll().stream()
-                .filter(player -> player.getPosition().toLowerCase().contains(position.toLowerCase()))
+                .filter(player -> position.equalsIgnoreCase(player.getPosition()))
                 .collect(Collectors.toList());
     }
 
     public List<Player> getPlayersByNation(String nation) {
         return playerRepository.findAll().stream()
-                .filter(player -> player.getNation().toLowerCase().contains(nation.toLowerCase()))
+                .filter(player -> nation.equalsIgnoreCase(player.getNation()))
                 .collect(Collectors.toList());
     }
 

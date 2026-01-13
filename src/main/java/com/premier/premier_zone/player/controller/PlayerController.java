@@ -34,7 +34,7 @@ public class PlayerController {
             return playerService.getPlayersFromTeam(team);
         }
         else if( name != null){
-            return playerService.getplayerByName(name);
+            return playerService.getPlayerByName(name);
         }
         else if( position != null){
             return playerService.getPlayersByPosition(position);
