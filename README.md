@@ -22,8 +22,6 @@ Estatísticas da premier league API
 - Validation
 - Hibernate
 
----
-
 ## Instalação
 
 1 - Clone o projeto
